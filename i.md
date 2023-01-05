@@ -5,4 +5,5 @@
 ## ‼️請使用Ctrl+D進行收藏本站!|电脑/Ipad/手机在线播放‼️
 ### 📧 邮箱联系方式一: info@avqq.com （发送任意内容获取最新地址）
 ### 📧 邮箱联系方式二: avqqhome@gmail.com （发送任意内容获取最新地址）
+### 最新地址发布页: https://xundizhi.com/12/
 ### 国际永久域名（需翻墙访问）：AVQQ.com
